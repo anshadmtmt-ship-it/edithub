@@ -1,7 +1,7 @@
 {
-  "name": "edit",
+  "name": "edithub",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -15,7 +15,6 @@
     "@dnd-kit/sortable": "^10.0.0",
     "@floating-ui/react": "^0.27.19",
     "@hookform/resolvers": "^5.4.0",
-    "@rolldown/binding-win32-x64-msvc": "^1.1.4",
     "clsx": "^2.1.1",
     "framer-motion": "^12.42.2",
     "lucide-react": "^1.23.0",
@@ -32,7 +31,6 @@
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.3",
     "oxlint": "^1.71.0",
-    "puppeteer": "^25.3.0",
     "tailwindcss": "^4.3.2",
     "typescript": "~6.0.2",
     "vite": "^8.1.1"
