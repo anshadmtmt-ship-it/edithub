@@ -55,10 +55,10 @@ const DashboardApp: React.FC = () => {
       <div className="noise-bg" />
 
       {/* Luxury gold gradient ambient background glow */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-[1200px] h-[550px] bg-gradient-radial from-[#FFD21F]/4 to-transparent rounded-full blur-3xl pointer-events-none z-0 select-none opacity-80" />
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-[1200px] lg:max-w-[1600px] xl:max-w-[1800px] h-[550px] bg-gradient-radial from-[#FFD21F]/4 to-transparent rounded-full blur-3xl pointer-events-none z-0 select-none opacity-80" />
 
       {/* Main Container */}
-      <div className="w-full max-w-6xl z-10 flex flex-col gap-6">
+      <div className="w-full max-w-6xl lg:max-w-[1440px] xl:max-w-[1600px] 2xl:max-w-[1760px] z-10 flex flex-col gap-6">
         {/* Header */}
         <Header />
 
@@ -66,14 +66,14 @@ const DashboardApp: React.FC = () => {
         <QuickAccess />
 
         {/* Main Section */}
-        <main className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start mt-2">
+        <main className="grid grid-cols-1 lg:grid-cols-[280px_1fr] gap-6 items-start mt-2">
           {/* Left Sidebar: Categories */}
-          <section className="lg:col-span-4 xl:col-span-3">
+          <section className="w-full">
             <Sidebar />
           </section>
 
           {/* Right Content Area: Tool links list */}
-          <section className="lg:col-span-8 xl:col-span-9">
+          <section className="w-full min-w-0">
             <ContentArea />
           </section>
         </main>
