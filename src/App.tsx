@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { ToastProvider } from './contexts/ToastContext';
 import { DashboardProvider, useDashboard } from './contexts/DashboardContext';
 import { Header } from './components/layout/Header';
@@ -96,6 +97,7 @@ export default function App() {
       <DashboardProvider>
         <DashboardApp />
       </DashboardProvider>
+      <Analytics />
     </ToastProvider>
   );
 }
